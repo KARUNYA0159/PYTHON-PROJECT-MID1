@@ -1,0 +1,6 @@
+Roll 101 courses: CS101 MA101
+Registration valid.
+Roll 102 courses: CS101 CS102
+Error: CS101 and CS102 cannot be combined.
+Roll 101 courses: PH101 MA101
+Error: duplicate roll number.

@@ -1,0 +1,8 @@
+Asha total: 229
+Ravi total: 253
+Meena total: 115
+Top student(s):
+Ravi with 253
+Python average: 66.33
+Maths average: 65.33
+Physics average: 67.33

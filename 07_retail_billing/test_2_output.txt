@@ -1,0 +1,20 @@
+Product name: Bag
+Unit price: 1000
+Quantity: 1
+Category F/G: G
+Product name: Shoes
+Unit price: 1000
+Quantity: 1
+Category F/G: G
+Product name: Book
+Unit price: 500
+Quantity: 1
+Category F/G: F
+ITEMIZED BILL
+Bag Rs 1000.0 tax Rs 120.0
+Shoes Rs 1000.0 tax Rs 120.0
+Book Rs 500.0 tax Rs 25.0
+Subtotal: Rs 2500.0
+Tax: Rs 265.0
+Discount: Rs 150
+Amount payable: Rs 2615.0

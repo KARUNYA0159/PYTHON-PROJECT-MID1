@@ -1,0 +1,14 @@
+Type D/W: D
+Amount: 500
+Deposit accepted.
+Type D/W: W
+Amount: 300
+Withdrawal accepted.
+Type D/W: W
+Amount: 400
+Withdrawal accepted.
+Type D/W: D
+Amount: 100
+Deposit accepted.
+Final balance: Rs 900.0
+Accepted: 4 Rejected: 0

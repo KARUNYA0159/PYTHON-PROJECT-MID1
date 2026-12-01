@@ -1,0 +1,8 @@
+Units for month 1: 50
+Units for month 2: 80
+Units for month 3: 100
+Month 1 bill: Rs 185.0
+Month 2 bill: Rs 266.0
+Unusual increase in month 2
+Month 3 bill: Rs 320.0
+Three-month total: Rs 771.0

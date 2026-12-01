@@ -1,0 +1,20 @@
+Product name: Tea
+Unit price: 100
+Quantity: 2
+Category F/G: F
+Product name: Soap
+Unit price: 100
+Quantity: 1
+Category F/G: G
+Product name: Rice
+Unit price: 400
+Quantity: 1
+Category F/G: F
+ITEMIZED BILL
+Tea Rs 200.0 tax Rs 10.0
+Soap Rs 100.0 tax Rs 12.0
+Rice Rs 400.0 tax Rs 20.0
+Subtotal: Rs 700.0
+Tax: Rs 42.0
+Discount: Rs 0
+Amount payable: Rs 742.0

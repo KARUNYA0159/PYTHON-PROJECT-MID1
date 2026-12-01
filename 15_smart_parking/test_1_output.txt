@@ -1,0 +1,5 @@
+Vehicle C car/B bike: C
+Entry HHMM: 0900
+Exit HHMM: 1030
+Charged hours: 2
+Parking fee: Rs 60

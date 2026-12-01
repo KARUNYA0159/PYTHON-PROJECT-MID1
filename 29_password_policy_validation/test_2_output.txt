@@ -1,0 +1,5 @@
+Sample password: short pass
+Fail: include uppercase.
+Fail: include a digit.
+Fail: spaces are not allowed.
+Password does not meet the policy.

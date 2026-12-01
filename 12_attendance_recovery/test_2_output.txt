@@ -1,0 +1,5 @@
+Classes held: 20
+Classes attended: 12
+Current attendance: 60.0 %
+Consecutive classes to attend: 12
+Attendance after recovery: 75.0 %
